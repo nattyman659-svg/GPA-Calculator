@@ -16,6 +16,12 @@ function CourseRow({
 }) {
   return (
     <div style={{display: "flex", flexWrap: "wrap", gap: 8 ,marginBottom: 8}}>
+      <input
+      aria-label="Course name"
+      placeholder="Course name"
+      value={course.name}
+      onChange={(e) => onUpdate(course.id,"name", e.target.value)}
+      />
       
     </div>
   )
