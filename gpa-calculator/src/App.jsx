@@ -22,7 +22,14 @@ function CourseRow({
       value={course.name}
       onChange={(e) => onUpdate(course.id,"name", e.target.value)}
       />
-      
+      <input
+      aria-label="Credit hours"
+      placeholder="Credit hours"
+      type="number"
+      min="0"
+      value={course.credits}
+      onChange={(e) =>  onUpdate(course.id , "credits", e.target.value)}
+      />
     </div>
   )
 }
