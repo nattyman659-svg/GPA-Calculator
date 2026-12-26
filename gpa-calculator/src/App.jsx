@@ -6,3 +6,17 @@ const scale = {
   "C+" : 2.5 , C : 2, "C-": 1.75,
   D : 1, F : 0
 }
+
+const newCourse = () => ({
+  id : Date.now(),
+  name :"" , grade :"A"
+});
+function CourseRow({
+  course , onUpdate , onRemove
+}) {
+  return (
+    <div style={{display: "flex", flexWrap: "wrap", gap: 8 ,marginBottom: 8}}>
+      
+    </div>
+  )
+}
