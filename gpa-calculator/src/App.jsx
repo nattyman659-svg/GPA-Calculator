@@ -30,6 +30,11 @@ function CourseRow({
       value={course.credits}
       onChange={(e) =>  onUpdate(course.id , "credits", e.target.value)}
       />
+      <select
+      aria-label="Grades"
+      value={course.grade}
+      onChange={(e) => onUpdate(course.id , "grade", e.target.value)}
+      >
     </div>
   )
 }
