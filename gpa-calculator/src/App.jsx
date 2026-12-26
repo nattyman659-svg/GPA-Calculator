@@ -35,6 +35,10 @@ function CourseRow({
       value={course.grade}
       onChange={(e) => onUpdate(course.id , "grade", e.target.value)}
       >
+        {Object.keys(scale).map((g) => (<option key = {g}>{g}</option>))}
+        </select>
+
+      <button onClick={() => onRemove(course.id)}>Delete</button>
     </div>
   )
 }
