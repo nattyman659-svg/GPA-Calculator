@@ -54,9 +54,13 @@ export default function App(){
 
   useEffect(() => {
     try{
-      localStorage("courses" , JSON.stringfy(courses));
+      localStorage.setItem("courses" , JSON.stringfy(courses));
     } catch {
 
     }
-  }) 
+  }, [courses]);
+  
+  const addCourse = () => setCourse([ ...courses, newCourse()]);
+  const removeCourse = (id) => setCourse(courses.filter((c) => c.id !== id));
+  
 }
