@@ -77,5 +77,16 @@ export default function App(){
 
   const gpa = total ? (points / total).toFixed(2) : "0.00";
 
-  
+  return (
+    <main main style={{maxWidth :600, margin: "0 auto" , padding : 16, fontFamily :"system-ui"}}>
+      <h1>GPA Calculator</h1>
+     <h2> GPA: {gpa}</h2>
+    <p>Total credits : {total} </p>
+
+    
+    
+    
+    
+    </main>
+  )
 }
