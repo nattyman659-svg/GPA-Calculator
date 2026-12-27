@@ -42,3 +42,13 @@ function CourseRow({
     </div>
   )
 }
+
+export default function App(){
+  const [courses , setCourse] = useState(() => {
+    try{
+     return JSON.parse(localStorage.getItem("courses") || [newCourse()]);
+    } catch {
+     return [newCourse()];
+    }
+  })
+}
