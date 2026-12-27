@@ -8,7 +8,7 @@ const scale = {
 }
 
 const newCourse = () => ({
-  id : Date.now(),
+  id : crypto.randomUUID(),
   name :"" , grade :"A"
 });
 function CourseRow({
@@ -62,5 +62,5 @@ export default function App(){
   
   const addCourse = () => setCourse([ ...courses, newCourse()]);
   const removeCourse = (id) => setCourse(courses.filter((c) => c.id !== id));
-  
+  const updateCourse = (id , field , value) => setCourse(courses.map(c) => (c.id === id ?{...c , [field]: value} : c));
 }
