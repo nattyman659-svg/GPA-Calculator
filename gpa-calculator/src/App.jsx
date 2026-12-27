@@ -51,4 +51,12 @@ export default function App(){
      return [newCourse()];
     }
   })
+
+  useEffect(() => {
+    try{
+      localStorage("courses" , JSON.stringfy(courses));
+    } catch {
+
+    }
+  }) 
 }
