@@ -62,5 +62,16 @@ export default function App(){
   
   const addCourse = () => setCourse([ ...courses, newCourse()]);
   const removeCourse = (id) => setCourse(courses.filter((c) => c.id !== id));
-  const updateCourse = (id , field , value) => setCourse(courses.map(c) => (c.id === id ?{...c , [field]: value} : c));
+  const updateCourse = (id , field , value) => setCourse(courses.map(c) => (c.id === id ? {...c , [field]: value} : c)));
+
+  let points = 0;
+  let total = 0;
+  for(const c of courses){
+    const credits = Number(c.credits);
+    if (credits > 0){
+      const gradePoints = scale[c.grade] ?? 0;
+      points += gradePoints * credits;
+      total += credits;
+    }
+  }
 }
