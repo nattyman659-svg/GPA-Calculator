@@ -83,10 +83,17 @@ export default function App(){
      <h2> GPA: {gpa}</h2>
     <p>Total credits : {total} </p>
 
+    {courses.length === 0 && <p>No courses added yet. Try to add some</p>}
+
+    {courses.map((course) => {
+        <CourseRow
+        key={course.id}
+        course={course}
+        onUpdate={updateCourse}
+        onRemove={removeCourse}/>
+    })}
     
-    
-    
-    
+    <button onClick={addCourse}> Add Course </button>
     </main>
   )
 }
