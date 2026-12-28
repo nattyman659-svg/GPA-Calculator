@@ -59,7 +59,8 @@ h1 {
   place-content: center;
 }
 
-.gpa { display: block; font-size: 3.5rem; font-variant-numeric: tabular-nums; }
+.gpa { display: block; font-size: 3.25rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.ring span { display: block; margin-top: 4px; line-height: 1.4; }
 .ring span, .muted { color: var(--muted); }
 .verdict { font-family: Georgia, serif; font-style: italic; font-size: 1.25rem; }
 
